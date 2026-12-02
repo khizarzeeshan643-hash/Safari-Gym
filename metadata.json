@@ -1,0 +1,6 @@
+{
+  "name": "Safari Gym — Safari Villas, Rawalpindi",
+  "description": "Flagship strength, cardio, and personal training club at Basement Safari Mall, Safari Villas, Rawalpindi. Transparent memberships, genuine supplements, and instant WhatsApp registration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
